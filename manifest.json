@@ -1,0 +1,374 @@
+[
+  {
+    "identifier": "MAHROUS-OPEN",
+    "file": "01-MAHROUS-OPEN.bin",
+    "size": 11909120,
+    "sha256": "e6a07e956151bb7d23d3aecb3988abb6e0793ee1620075b10abe9826321cb833",
+    "parts": [
+      {
+        "id": "gapd7200-mahrous-open-e6a07e956151bb7d-000",
+        "size": 4194304,
+        "sha256": "444116fd00f8b61d402569882f57da99b880f4a12616da6d02d18031d326322c"
+      },
+      {
+        "id": "gapd7200-mahrous-open-e6a07e956151bb7d-001",
+        "size": 4194304,
+        "sha256": "debbfab844688b1cca52c71b464b197f0ffa27c5c762cc0540d4f4b7614e76fb"
+      },
+      {
+        "id": "gapd7200-mahrous-open-e6a07e956151bb7d-002",
+        "size": 3520512,
+        "sha256": "c14fd2cbc62037fa9d62d5f85db211e90ec07ef827ce3fa74cf1ebba829549d5"
+      }
+    ],
+    "components": [
+      {
+        "file": "kernel.fit",
+        "bytes": 4917412,
+        "sha256": "5ecfa792a0e421396848a0fb08d55f27e19d1773fa747f7be4d2586497e52e7f"
+      },
+      {
+        "file": "rootfs.bin",
+        "bytes": 6983680,
+        "sha256": "298b2c8cbca7e9d5ed04eaf26c4af6a53539052ceac6b5a4c2bd9cadc82816a0"
+      }
+    ],
+    "component_to_tar_member": {
+      "kernel.fit": "kernel",
+      "rootfs.bin": "rootfs"
+    }
+  },
+  {
+    "identifier": "ABOZYAD-OPEN",
+    "file": "02-ABOZYAD-OPEN.bin",
+    "size": 12738560,
+    "sha256": "2d2cf8987c3cfe995fa37e3ef7ce3aba1cbc3b99cf9aeb592ade64262f8fcda8",
+    "parts": [
+      {
+        "id": "gapd7200-abozyad-open-2d2cf8987c3cfe99-000",
+        "size": 4194304,
+        "sha256": "b08b4d3ce7c48aa4361da586b4cacf9073e439cfb9ddd73ce5726c4e2159fa1c"
+      },
+      {
+        "id": "gapd7200-abozyad-open-2d2cf8987c3cfe99-001",
+        "size": 4194304,
+        "sha256": "0a5c090ac5b360a62d3b24f32801c07195cc505251173feebb9ad9387282237c"
+      },
+      {
+        "id": "gapd7200-abozyad-open-2d2cf8987c3cfe99-002",
+        "size": 4194304,
+        "sha256": "55d589df146afcc2400a2954caf02ce422fe7214298a8cf8a8d46c0b656dce6f"
+      },
+      {
+        "id": "gapd7200-abozyad-open-2d2cf8987c3cfe99-003",
+        "size": 155648,
+        "sha256": "e1578aa01eb314bcfa0dff691a51e454aafdc39e2152456838e4d1b9931e34d6"
+      }
+    ],
+    "components": [
+      {
+        "file": "kernel.fit",
+        "bytes": 3078988,
+        "sha256": "afc2caac8263506f57688512f8bca3d693768fc1c4447e6bc13a3186a8da6935"
+      },
+      {
+        "file": "rootfs.bin",
+        "bytes": 9650176,
+        "sha256": "4e2451243f94cc5a3b27163df075b21bb71467d9eeed756d09ac17d288d11755"
+      }
+    ],
+    "component_to_tar_member": {
+      "kernel.fit": "kernel",
+      "rootfs.bin": "rootfs"
+    }
+  },
+  {
+    "identifier": "ABORAGHDA-DDWRT",
+    "file": "03-ABORAGHDA-DDWRT.bin",
+    "size": 20090880,
+    "sha256": "7a6de964ee2efd8ead626bdc37e0d49925ac8471d153b8b89cee99301c67bc60",
+    "parts": [
+      {
+        "id": "gapd7200-aboraghda-ddwrt-7a6de964ee2efd8e-000",
+        "size": 4194304,
+        "sha256": "4529cad58dbf04cc17bd01889db78dbb5d4a5a37ead6447f5d4781a65cc57916"
+      },
+      {
+        "id": "gapd7200-aboraghda-ddwrt-7a6de964ee2efd8e-001",
+        "size": 4194304,
+        "sha256": "071e76ad881e41bb12d45f9ce4735b27528c595db1b91f2c57d0ef04f79cf439"
+      },
+      {
+        "id": "gapd7200-aboraghda-ddwrt-7a6de964ee2efd8e-002",
+        "size": 4194304,
+        "sha256": "d85b0a768ecb893d160e193a21a34e58dc4ea8cf78afb38e71dd9d861d440375"
+      },
+      {
+        "id": "gapd7200-aboraghda-ddwrt-7a6de964ee2efd8e-003",
+        "size": 4194304,
+        "sha256": "a61c30032dcac6b1f30762f80debe7986f405a686da3fe792afd13ae50cce47b"
+      },
+      {
+        "id": "gapd7200-aboraghda-ddwrt-7a6de964ee2efd8e-004",
+        "size": 3313664,
+        "sha256": "253469300295549df41a34c4421f3b5f442d5599b7b5e11751bef2d39028e0e2"
+      }
+    ],
+    "components": [
+      {
+        "file": "linux.bin",
+        "bytes": 20082552,
+        "sha256": "24a310ea9c25428a549107f5dc7f12842710ecaf35400ad15e5ad2816b2a03cd"
+      }
+    ],
+    "component_to_tar_member": {
+      "linux.bin": "linux"
+    }
+  },
+  {
+    "identifier": "ABOZYAD-DDWRT",
+    "file": "04-ABOZYAD-DDWRT.bin",
+    "size": 20090880,
+    "sha256": "7a6de964ee2efd8ead626bdc37e0d49925ac8471d153b8b89cee99301c67bc60",
+    "parts": [
+      {
+        "id": "gapd7200-abozyad-ddwrt-7a6de964ee2efd8e-000",
+        "size": 4194304,
+        "sha256": "4529cad58dbf04cc17bd01889db78dbb5d4a5a37ead6447f5d4781a65cc57916"
+      },
+      {
+        "id": "gapd7200-abozyad-ddwrt-7a6de964ee2efd8e-001",
+        "size": 4194304,
+        "sha256": "071e76ad881e41bb12d45f9ce4735b27528c595db1b91f2c57d0ef04f79cf439"
+      },
+      {
+        "id": "gapd7200-abozyad-ddwrt-7a6de964ee2efd8e-002",
+        "size": 4194304,
+        "sha256": "d85b0a768ecb893d160e193a21a34e58dc4ea8cf78afb38e71dd9d861d440375"
+      },
+      {
+        "id": "gapd7200-abozyad-ddwrt-7a6de964ee2efd8e-003",
+        "size": 4194304,
+        "sha256": "a61c30032dcac6b1f30762f80debe7986f405a686da3fe792afd13ae50cce47b"
+      },
+      {
+        "id": "gapd7200-abozyad-ddwrt-7a6de964ee2efd8e-004",
+        "size": 3313664,
+        "sha256": "253469300295549df41a34c4421f3b5f442d5599b7b5e11751bef2d39028e0e2"
+      }
+    ],
+    "components": [
+      {
+        "file": "linux.bin",
+        "bytes": 20082552,
+        "sha256": "24a310ea9c25428a549107f5dc7f12842710ecaf35400ad15e5ad2816b2a03cd"
+      }
+    ],
+    "component_to_tar_member": {
+      "linux.bin": "linux"
+    }
+  },
+  {
+    "identifier": "ABORAGHDA-OPEN",
+    "file": "05-ABORAGHDA-OPEN.bin",
+    "size": 7833600,
+    "sha256": "8a46dc63b42cce36fb120a30dd7cf794fdf9c311587d0e1dbbadb834f6db0bd1",
+    "parts": [
+      {
+        "id": "gapd7200-aboraghda-open-8a46dc63b42cce36-000",
+        "size": 4194304,
+        "sha256": "1c8c763327dac9d2a68a94e5f3c29f9956dfcc58202c01321bcafe73329ebc20"
+      },
+      {
+        "id": "gapd7200-aboraghda-open-8a46dc63b42cce36-001",
+        "size": 3639296,
+        "sha256": "f04879ad43230e8e3fb47ca294aa4c8932e564a30159a8a892ba3f050d8902f3"
+      }
+    ],
+    "components": [
+      {
+        "file": "kernel.fit",
+        "bytes": 3256476,
+        "sha256": "9963b87a110d0bfe56ec0a91eb50d5be56db407a03eeb3463b36d752a16bd108"
+      },
+      {
+        "file": "rootfs.bin",
+        "bytes": 4571136,
+        "sha256": "6ad827bdbebcd8e2c73707d6f78ef19ded80cdb33beb5224529f4c6d46ba9e9b"
+      }
+    ],
+    "component_to_tar_member": {
+      "kernel.fit": "kernel",
+      "rootfs.bin": "rootfs"
+    }
+  },
+  {
+    "identifier": "HORUS-OPEN",
+    "file": "HORUS-OPEN-Wifi-Fixed-Pandora.bin",
+    "size": 12912640,
+    "sha256": "a90ee3d27a12ada1d4c1e372ab4895b3d798469dbaf3ee13598da4648340b764",
+    "parts": [
+      {
+        "id": "gapd7200-horus-open-a90ee3d27a12ada1-000",
+        "size": 4194304,
+        "sha256": "cc48ccc1d71feb706408d1478996bdb8cdeee20b6948a752fed7ad8e14c43ec8"
+      },
+      {
+        "id": "gapd7200-horus-open-a90ee3d27a12ada1-001",
+        "size": 4194304,
+        "sha256": "0045fae1f808a5a9b6462317699bffbe15f0107bb5609e418c5e6a75bd6e1050"
+      },
+      {
+        "id": "gapd7200-horus-open-a90ee3d27a12ada1-002",
+        "size": 4194304,
+        "sha256": "c43beaca107fc3bd807bd45394cc9e78a88480a2e702e5d2a3927947b8da9d18"
+      },
+      {
+        "id": "gapd7200-horus-open-a90ee3d27a12ada1-003",
+        "size": 329728,
+        "sha256": "7bfca001396fda8c358ca8738f92fc9868f00fbbbdd7ed6bfb77a10ccc55ea9c"
+      }
+    ],
+    "components": [
+      {
+        "file": "kernel.fit",
+        "bytes": 4318732,
+        "sha256": "f47a1f0306f856231368a61fbb311126f2267e471c3c49563badecc9ac30d02b"
+      },
+      {
+        "file": "rootfs.bin",
+        "bytes": 8582412,
+        "sha256": "ce5b6dd4f116543a2472b9d3cbdcb56fca8db49781135266678edd7b2b79e2fa"
+      }
+    ],
+    "component_to_tar_member": {
+      "kernel.fit": "kernel",
+      "rootfs.bin": "rootfs"
+    }
+  },
+  {
+    "identifier": "BASEM-DDWRT",
+    "file": "BASEM-DDWRT.bin",
+    "size": 19793920,
+    "sha256": "b59a6eb04ab4fb1d653310bc2b5bbac86b43d25c1d0f8468ef6c2e44bfadb257",
+    "parts": [
+      {
+        "id": "gapd7200-basem-ddwrt-b59a6eb04ab4fb1d-000",
+        "size": 4194304,
+        "sha256": "f18b78be7eafc6bbf9ad880eb22cd18787a1eb99f714041953c3e57c719a46bc"
+      },
+      {
+        "id": "gapd7200-basem-ddwrt-b59a6eb04ab4fb1d-001",
+        "size": 4194304,
+        "sha256": "08885a5606a3b63bc6e66cfae46953be6b0e390abe750b0cdb471934868e6917"
+      },
+      {
+        "id": "gapd7200-basem-ddwrt-b59a6eb04ab4fb1d-002",
+        "size": 4194304,
+        "sha256": "a0dfd71607472ffc73b8970517643a53608a46293db033ebfdd84dfc8eba268a"
+      },
+      {
+        "id": "gapd7200-basem-ddwrt-b59a6eb04ab4fb1d-003",
+        "size": 4194304,
+        "sha256": "a9cb789cd7d860b57468be6580e8b37e76527886afdc29e3e6b3bb3ee3f5d7f4"
+      },
+      {
+        "id": "gapd7200-basem-ddwrt-b59a6eb04ab4fb1d-004",
+        "size": 3016704,
+        "sha256": "9e8966d07069ee71c9cf1913628703824aade3cc7050ce7204d5c647fad5e3fe"
+      }
+    ],
+    "components": [
+      {
+        "file": "linux.bin",
+        "bytes": 19788186,
+        "sha256": "b8debe221208bed1de7030636cb746db39c4f22afc9bf3e6c7a95c9049bc2bef"
+      }
+    ],
+    "component_to_tar_member": {
+      "linux.bin": "linux"
+    }
+  },
+  {
+    "identifier": "HORUS-DDWRT",
+    "file": "08-HORUS-DDWRT.bin",
+    "size": 19097600,
+    "sha256": "43847d0c44b14f657308c781bd78f52d6694d62604c8f152cf0c2c2ba2d077f0",
+    "parts": [
+      {
+        "id": "gapd7200-horus-ddwrt-43847d0c44b14f65-000",
+        "size": 4194304,
+        "sha256": "76e49f7253ca31a199306bc139e1dbf7b9524401aae466a640bf3dce69cffa65"
+      },
+      {
+        "id": "gapd7200-horus-ddwrt-43847d0c44b14f65-001",
+        "size": 4194304,
+        "sha256": "52bd2120e6afc21f00c310afff8f2fc3a46c82b4637ed237055947a5164aac63"
+      },
+      {
+        "id": "gapd7200-horus-ddwrt-43847d0c44b14f65-002",
+        "size": 4194304,
+        "sha256": "d9df3002fed3b273b352d598d23d75b1cee204cca9ea83881dfd7c56a2640dec"
+      },
+      {
+        "id": "gapd7200-horus-ddwrt-43847d0c44b14f65-003",
+        "size": 4194304,
+        "sha256": "0282228ea19ab0432d3ffefd9405f32c6615531fab5be125d607ec54b80b3291"
+      },
+      {
+        "id": "gapd7200-horus-ddwrt-43847d0c44b14f65-004",
+        "size": 2320384,
+        "sha256": "2feece0a5a58131a6652d5eb47c4ab82776f531de7f3f779cd5be8e88ad91725"
+      }
+    ],
+    "components": [
+      {
+        "file": "linux.bin",
+        "bytes": 19093870,
+        "sha256": "15731e461134deab75dadb604ed05a2c91eeedecaf79f0dc8e7af017ce1a504b"
+      }
+    ],
+    "component_to_tar_member": {
+      "linux.bin": "linux"
+    }
+  },
+  {
+    "identifier": "BASEM-OPEN",
+    "file": "basm-open-wrt-CANDIDATE.bin",
+    "size": 10926080,
+    "sha256": "4bdf6a3314ecfed2deabd6b7f9f79f2787a937458eef8594f762d78ae23aea39",
+    "parts": [
+      {
+        "id": "gapd7200-basem-open-4bdf6a3314ecfed2-000",
+        "size": 4194304,
+        "sha256": "bcd580d9d6695620a1a8589aa58ee2e18c1829eb9a903e718651cfbecd3018fc"
+      },
+      {
+        "id": "gapd7200-basem-open-4bdf6a3314ecfed2-001",
+        "size": 4194304,
+        "sha256": "850150ba708af0b196227ce4c3a32087872f1358091b88e6eddca9b11c4e8607"
+      },
+      {
+        "id": "gapd7200-basem-open-4bdf6a3314ecfed2-002",
+        "size": 2537472,
+        "sha256": "ba30d55eb3360900653c44ca928c6e5ecb100180e6b8c9ccc5934f9c919239b2"
+      }
+    ],
+    "components": [
+      {
+        "file": "kernel.bin",
+        "bytes": 3682304,
+        "sha256": "deaad601cd7d61e508ef41b2efa09c244f1379c08788feb5ab3b560810f8f9f5"
+      },
+      {
+        "file": "rootfs.bin",
+        "bytes": 7237632,
+        "sha256": "2d5d7a65efe839c4fd0d83cf6f76ec3b0989834412ca76715743eb47a0bc485f"
+      }
+    ],
+    "component_to_tar_member": {
+      "kernel.bin": "kernel",
+      "rootfs.bin": "rootfs"
+    }
+  }
+]
